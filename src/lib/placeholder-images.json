@@ -1,0 +1,16 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-learning",
+      "description": "Abstract library or study space promoting learning.",
+      "imageUrl": "https://picsum.photos/seed/learn/1200/800",
+      "imageHint": "learning library"
+    },
+    {
+      "id": "idea-lightbulb",
+      "description": "Minimalist lightbulb representing intelligence and ideas.",
+      "imageUrl": "https://picsum.photos/seed/idea/600/400",
+      "imageHint": "innovation lightbulb"
+    }
+  ]
+}
